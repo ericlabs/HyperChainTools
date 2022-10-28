@@ -1,0 +1,9 @@
+# personal ignores for OrbitLedger
+node_modules/
+logs/
+.DS_Store
+*.log
+dist/
+tmp/
+.env
+AGENTS.md
