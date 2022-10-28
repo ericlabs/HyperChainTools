@@ -1,0 +1,12 @@
+{
+  "name": "orbitledger",
+  "version": "0.1.0",
+  "description": "Solo project toolkit for tracking mixed Web2/Web3 experiments",
+  "main": "src/ledger.js",
+  "scripts": {
+    "start": "node src/ledger.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
