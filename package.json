@@ -6,6 +6,9 @@
   "scripts": {
     "start": "node src/ledger.js"
   },
+  "bin": {
+    "orbitledger": "bin/orbitledger.js"
+  },
   "engines": {
     "node": ">=16"
   }
