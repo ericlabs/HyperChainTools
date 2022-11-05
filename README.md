@@ -13,3 +13,15 @@ OrbitLedger is a solo experiment that blends Web2-and-Web3 tooling into a person
 - `scripts/` (future) will store small automation scripts that seed or sync data.
 
 This repo is intentionally personal and iterative: each nibble of work leads to a commit, slowly building something believable from scratch.
+
+## Usage
+
+- `npm run start` loads the core ledger helpers (`src/ledger.js`) in case I want to tinker with the objects directly.
+- `orbitledger seed` and `orbitledger journal` (see `bin/orbitledger.js`) are the current CLI shortcuts I run after hours.
+- Scripts in `scripts/` are loose helpers that mirror journal entries and export flows; they stay lightweight so I can update them without worrying about heavy setup.
+
+## Future work
+
+- Build a small web visualizer for the ledger so I can browse trades and collections before pushing commits.
+- Add a scheduler that wires `scripts/export-ledger.js` into a weekend cron job with automated uploads to a personal archive.
+- Introduce a `docs/changelog.md` to record how each exported snapshot evolved, keeping the history human and handwritten.
